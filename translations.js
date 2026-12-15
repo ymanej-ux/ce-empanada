@@ -52,7 +52,7 @@ const TRANSLATIONS = {
   ],
 
   // ----- Slideshow and video -----
-  "Init pa, crispy pa!": ["Mainit pa, crispy pa!", "Init pa, crispy pa!"],
+  "Hot and crispy!": ["Mainit pa, crispy pa!", "Init pa, crispy pa!"],
   "Previous photo": ["Nakaraang larawan", "Miaging litrato"],
   "Next photo": ["Susunod na larawan", "Sunod nga litrato"],
   "Pause slideshow": ["Ihinto ang slideshow", "Pahunonga ang slideshow"],
