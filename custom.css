@@ -36,7 +36,16 @@ h3 { font-size: 1.45rem; }
   .hero.has-image { background-size: auto, max(56vw, 68rem) auto, auto; }
 }
 
-/* Bigger food pictures on desktop: 2 in a row, not 4 */
-@media (min-width: 960px) {
-  .gallery { grid-template-columns: 1fr 1fr; }
+/* Photo slideshow: one framed rectangle in the middle of the page */
+.gallery.slider {
+  max-width: 45rem;
+  margin: 1rem auto 0;
+  border: 6px solid #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--color-text) 25%, transparent);
+}
+
+.gallery.slider img {
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
 }

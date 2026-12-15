@@ -76,6 +76,8 @@
 
   "gallery": {
     "title": "Init pa, crispy pa!",
+    "layout": "slider",
+    "autoplay": 4,
     "images": [
       { "src": "images/empanada.jpg", "alt": "Five golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
       { "src": "images/boxes.jpg", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
