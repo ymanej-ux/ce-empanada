@@ -67,8 +67,8 @@
       { "title": "Empanada", "category": "empanada", "column": 1 },
       { "title": "Pang-merienda", "category": "merienda", "column": 2 }
     ],
-    "highlightTitle": "Pre-order:",
-    "highlight": "message us ahead of time to reserve yours!",
+    "highlightTitle": "Customize your empanada box!",
+    "highlight": "Mix your favorite flavors. Message us to pre-order.",
     "currency": "₱",
     "freeLabel": "Ask price",
     "soldOutLabel": "Ubos na"
@@ -79,12 +79,17 @@
     "layout": "slider",
     "autoplay": 4,
     "images": [
-      { "src": "images/empanada.jpg", "alt": "Five golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
+      { "src": "images/empanada.jpg", "alt": "Golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
+      { "src": "images/big-box.jpg", "alt": "Big box full of golden-brown empanada with thank you stickers" },
+      { "src": "images/ribbon-box.jpg", "alt": "White window box of empanada tied with a large red ribbon" },
+      { "src": "images/stack.jpg", "alt": "Two polka dot gift boxes and a clear tray of empanada, stacked and tied with red ribbon" },
       { "src": "images/boxes.jpg", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
       { "src": "images/party-box.jpg", "alt": "Big white box of pork and chicken empanada tied with a red ribbon" },
       { "src": "images/gift-box.jpg", "alt": "Polka dot gift box of empanada tied with a red ribbon" },
       { "src": "images/packs.jpg", "alt": "Freshly made empanada packed and ready to go" },
-      { "src": "images/chips.jpg", "alt": "Pack of cassava chips" }
+      { "src": "images/white-box.jpg", "alt": "White gift box of empanada with a red ribbon and thank you sticker" },
+      { "src": "images/chips.jpg", "alt": "Pack of cassava chips" },
+      { "src": "images/customize.jpg", "alt": "Poster: Customize your empanada box. Vegetable with cheese, vegetable with cheese and egg, ham and cheese, pork special, chicken special" }
     ]
   },
 

@@ -49,3 +49,24 @@ h3 { font-size: 1.45rem; }
   aspect-ratio: 4 / 3;
   border-radius: 0;
 }
+
+/* Many photos: on phones the dots get their own line under the buttons */
+@media (max-width: 639px) {
+  .slider-controls { flex-wrap: wrap; }
+  .slider-dots { order: 1; flex-basis: 100%; justify-content: center; }
+}
+
+/* Video: the same frame as the slideshow */
+.promo-video {
+  display: block;
+  width: 100%;
+  max-width: 45rem;
+  height: auto;
+  margin: 2rem auto 0;
+  border: 6px solid #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--color-text) 25%, transparent);
+}
+
+/* Free delivery box above the order buttons */
+.delivery { margin: 1rem 0 1.5rem; }
