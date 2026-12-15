@@ -1,0 +1,87 @@
+{
+  "business": {
+    "name": "CE Empanada",
+    "shortName": "CE Empanada",
+    "kicker": "Baclayon, Bohol · Made to order",
+    "heroText": "Golden-brown empanada, putomaya and chips, lami kaayo! Order online ahead of time, or find us at the mercado every tabo.",
+    "heroButton": "See the menu",
+    "pageTitle": "CE Empanada | Pre-order empanada in Baclayon, Bohol",
+    "metaDescription": "CE Empanada in Baclayon, Bohol. Pre-order golden-brown empanada, putomaya and chips online, or find us at the mercado every tabo (market day).",
+    "location": "Baclayon, Bohol",
+    "language": "en"
+  },
+
+  "contact": {
+    "phone": "+63 991 915 8448",
+    "phoneIsPlaceholder": false,
+    "email": "",
+    "messengerUsername": "61597273335024"
+  },
+
+  "address": {
+    "navLabel": "Find us",
+    "title": "Order & Find Us",
+    "lines": ["123 Placeholder Street", "Baclayon, Bohol 6301"],
+    "mapsQuery": "123 Placeholder Street, Baclayon, Bohol",
+    "isPlaceholder": true,
+    "note": "Naa pud mi sa mercado sa Baclayon kada tabo. Message us first to ask where to find us!"
+  },
+
+  "hours": {
+    "navLabel": "Hours",
+    "title": "Order Hours",
+    "rows": [
+      { "days": "Online orders, Monday – Saturday", "time": "8:00 AM – 6:00 PM" },
+      { "days": "Online orders, Sunday", "time": "Closed" },
+      { "days": "Mercado (market day)", "time": "Every tabo" }
+    ],
+    "note": "Please message or call before you visit, so we can confirm your order and pick-up time."
+  },
+
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61597273335024",
+    "instagram": "",
+    "tiktok": ""
+  },
+
+  "colors": {
+    "primary": "#94510f",
+    "primaryDark": "#6b3607",
+    "accent": "#eba63a",
+    "background": "#fffaf0",
+    "backgroundAlt": "#fcefd8",
+    "text": "#38230f",
+    "textSoft": "#674a2f"
+  },
+
+  "fonts": {
+    "body": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "googleFontsUrl": ""
+  },
+
+  "menu": {
+    "navLabel": "Menu",
+    "title": "Our Menu",
+    "intro": "Sample items and prices for now. Message us for today's menu.",
+    "groups": [
+      { "title": "Empanada", "category": "empanada", "column": 1 },
+      { "title": "Putomaya", "category": "putomaya", "column": 2 },
+      { "title": "Chips", "category": "chips", "column": 2 }
+    ],
+    "highlightTitle": "Pre-order:",
+    "highlight": "message or call us ahead of time to reserve yours.",
+    "currency": "₱",
+    "freeLabel": "Libre!",
+    "soldOutLabel": "Ubos na"
+  },
+
+  "gallery": {
+    "title": "Lami kaayo! A look at our food",
+    "images": []
+  },
+
+  "footer": {
+    "note": "Daghang salamat sa inyong order!"
+  }
+}
