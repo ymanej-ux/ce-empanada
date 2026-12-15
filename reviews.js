@@ -48,7 +48,7 @@ async function showReviews() {
   const section = document.getElementById("reviews");
   const message = document.getElementById("review-message"); // only on reviews.html
   try {
-    const response = await fetch("reviews.json");
+    const response = await fetch("reviews.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const reviews = await response.json();
     if (!reviews.length) return; // nothing yet: keep the section hidden / the message visible

@@ -502,7 +502,7 @@ async function fillMenu(s) {
   });
 
   try {
-    const response = await fetch("menu.json");
+    const response = await fetch("menu.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const items = await response.json();
 
@@ -553,7 +553,7 @@ function fillFooter(s) {
 
 async function buildSite() {
   try {
-    const response = await fetch("site.json");
+    const response = await fetch("site.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const s = await response.json();
 
