@@ -9,7 +9,7 @@
     "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order yours today!",
     "location": "Baclayon, Bohol",
     "language": "en",
-    "heroImage": { "src": "images/hero.jpg", "position": "78% 60%" }
+    "heroImage": { "src": "images/hero.webp", "position": "78% 60%" }
   },
 
   "contact": {
@@ -79,17 +79,17 @@
     "layout": "slider",
     "autoplay": 4,
     "images": [
-      { "src": "images/empanada.jpg", "alt": "Golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
-      { "src": "images/big-box.jpg", "alt": "Big box full of golden-brown empanada with thank you stickers" },
-      { "src": "images/ribbon-box.jpg", "alt": "White window box of empanada tied with a large red ribbon" },
-      { "src": "images/stack.jpg", "alt": "Two polka dot gift boxes and a clear tray of empanada, stacked and tied with red ribbon" },
-      { "src": "images/boxes.jpg", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
-      { "src": "images/party-box.jpg", "alt": "Big white box of pork and chicken empanada tied with a red ribbon" },
-      { "src": "images/gift-box.jpg", "alt": "Polka dot gift box of empanada tied with a red ribbon" },
-      { "src": "images/packs.jpg", "alt": "Freshly made empanada packed and ready to go" },
-      { "src": "images/white-box.jpg", "alt": "White gift box of empanada with a red ribbon and thank you sticker" },
-      { "src": "images/chips.jpg", "alt": "Pack of cassava chips" },
-      { "src": "images/customize.jpg", "alt": "Poster: Customize your empanada box. Vegetable with cheese, vegetable with cheese and egg, ham and cheese, pork special, chicken special" }
+      { "src": "images/empanada.webp", "alt": "Golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
+      { "src": "images/big-box.webp", "alt": "Big box full of golden-brown empanada with thank you stickers" },
+      { "src": "images/ribbon-box.webp", "alt": "White window box of empanada tied with a large red ribbon" },
+      { "src": "images/stack.webp", "alt": "Two polka dot gift boxes and a clear tray of empanada, stacked and tied with red ribbon" },
+      { "src": "images/boxes.webp", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
+      { "src": "images/party-box.webp", "alt": "Big white box of pork and chicken empanada tied with a red ribbon" },
+      { "src": "images/gift-box.webp", "alt": "Polka dot gift box of empanada tied with a red ribbon" },
+      { "src": "images/packs.webp", "alt": "Freshly made empanada packed and ready to go" },
+      { "src": "images/white-box.webp", "alt": "White gift box of empanada with a red ribbon and thank you sticker" },
+      { "src": "images/chips.webp", "alt": "Pack of cassava chips" },
+      { "src": "images/customize.webp", "alt": "Poster: Customize your empanada box. Vegetable with cheese, vegetable with cheese and egg, ham and cheese, pork special, chicken special" }
     ]
   },
 

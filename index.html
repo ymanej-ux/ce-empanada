@@ -47,7 +47,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="CE Empanada, Baclayon, Bohol: golden-brown empanadas">
   <meta name="theme-color" content="#94510f">
-  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <!-- Speed: ask for the settings, the menu and the top photo right away,
+       instead of waiting until site.js has finished loading. -->
+  <link rel="preload" href="site.json" as="fetch" crossorigin>
+  <link rel="preload" href="menu.json" as="fetch" crossorigin>
+  <link rel="preload" href="images/hero.webp" as="image" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="custom.css?v=2">
   <!-- Without JavaScript the page cannot be filled in, so at least show the message below. -->
@@ -87,7 +94,7 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <img class="hero-logo" src="images/logo.png" alt="" width="400" height="400">
+        <img class="hero-logo" src="images/logo.webp" alt="" width="400" height="400">
         <p class="hero-kicker" data-site="business.kicker"></p>
         <h1 data-site="business.name"></h1>
         <p class="hero-text" data-site="business.heroText"></p>
@@ -116,9 +123,9 @@
       <div class="container">
         <h2 data-site="gallery.title"></h2>
         <ul class="gallery" id="gallery-list"></ul>
-        <!-- Short silent video. "controls" lets visitors pause it. -->
+        <!-- Short silent video. video.js downloads and plays it only when it is almost on screen. "controls" lets visitors pause it. -->
         <video class="promo-video" src="images/video.mp4" poster="images/video.jpg" width="780" height="584"
-               autoplay muted loop playsinline controls preload="metadata"
+               muted loop playsinline controls preload="none"
                aria-label="Video of a polka dot gift box filled with empanada"></video>
       </div>
     </section>
@@ -172,7 +179,8 @@
 
   <script src="translations.js?v=2" defer></script>
   <script src="lang.js?v=1" defer></script>
-  <script src="site.js?v=2" defer></script>
+  <script src="site.js?v=3" defer></script>
+  <script src="video.js?v=1" defer></script>
   <script src="reviews.js?v=2" defer></script>
 </body>
 </html>

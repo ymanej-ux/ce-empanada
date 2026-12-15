@@ -1,0 +1,3 @@
+# Cloudflare Pages settings: let phones keep the photos for one day, so the next visit is faster.
+/images/*
+  Cache-Control: public, max-age=86400
