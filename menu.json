@@ -1,6 +1,10 @@
 [
-  { "name": "Empanada", "description": "Crispy, golden brown and freshly made. Our specialty!", "price": 0, "category": "empanada", "available": true },
+  { "name": "Vegetable", "price": 18, "category": "empanada", "available": true },
+  { "name": "Vegetable with Cheese", "price": 18, "category": "empanada", "available": true },
+  { "name": "Egg with Cheese", "price": 18, "category": "empanada", "available": true },
+  { "name": "Ham & Cheese", "price": 18, "category": "empanada", "available": true },
+  { "name": "Special Pork & Chicken", "price": 25, "category": "empanada", "available": true },
 
-  { "name": "Putomaya", "description": "Soft, sticky rice. Perfect for breakfast or merienda.", "price": 0, "category": "merienda", "available": true },
-  { "name": "Chips", "description": "Crunchy and good for sharing.", "price": 0, "category": "merienda", "available": true }
+  { "name": "Puto Maya", "description": "Soft, sticky rice. Perfect for breakfast or merienda.", "price": 15, "category": "merienda", "available": true },
+  { "name": "Chips", "description": "Crunchy and good for sharing.", "price": 50, "category": "merienda", "available": true }
 ]

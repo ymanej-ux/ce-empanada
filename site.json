@@ -6,7 +6,7 @@
     "heroText": "Crispy, golden brown and made with love. Lami kaayo! Pre-order online, or find us at the mercado every tabo.",
     "heroButton": "See what's cooking",
     "pageTitle": "CE Empanada | Crispy, fresh empanada in Baclayon, Bohol",
-    "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Putomaya and chips too! Message us to pre-order, or find us at the mercado every tabo.",
+    "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order, or find us at the mercado every tabo.",
     "location": "Baclayon, Bohol",
     "language": "en",
     "heroImage": { "src": "images/hero.svg", "position": "78% 60%" }
@@ -62,9 +62,9 @@
   "menu": {
     "navLabel": "Menu",
     "title": "Lami nga mga paborito",
-    "intro": "Made to order. Message us for today's prices and availability.",
+    "intro": "Freshly made empanada in 5 flavors, from ₱18!",
     "groups": [
-      { "title": "Our specialty", "category": "empanada", "column": 1 },
+      { "title": "Empanada", "category": "empanada", "column": 1 },
       { "title": "Pang-merienda", "category": "merienda", "column": 2 }
     ],
     "highlightTitle": "Pre-order:",
@@ -78,7 +78,7 @@
     "title": "Init pa, crispy pa!",
     "images": [
       { "src": "images/empanada.svg", "alt": "Drawing of three golden-brown empanadas on a plate" },
-      { "src": "images/putomaya.svg", "alt": "Drawing of putomaya sticky rice on a banana leaf" },
+      { "src": "images/putomaya.svg", "alt": "Drawing of puto maya sticky rice on a banana leaf" },
       { "src": "images/chips.svg", "alt": "Drawing of a bowl full of crunchy chips" },
       { "src": "images/mercado.svg", "alt": "Drawing of a CE Empanada stall at the mercado" }
     ]
