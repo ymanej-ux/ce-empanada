@@ -1,12 +1,6 @@
 [
-  { "name": "Chicken Empanada", "description": "Chicken, potato and carrots in a golden-brown crust.", "price": 25, "category": "empanada", "available": true },
-  { "name": "Pork Empanada", "description": "Savory ground pork with vegetables.", "price": 25, "category": "empanada", "available": true },
-  { "name": "Ham & Cheese Empanada", "description": "Ham and melted cheese.", "price": 30, "category": "empanada", "available": true },
-  { "name": "Empanada Box (12 pieces)", "description": "Chicken or pork, for parties and pasalubong.", "price": 290, "category": "empanada", "available": true },
+  { "name": "Empanada", "description": "Crispy, golden brown and freshly made. Our specialty!", "price": 0, "category": "empanada", "available": true },
 
-  { "name": "Putomaya", "description": "Sticky rice cooked in coconut milk with ginger.", "price": 20, "category": "putomaya", "available": true },
-  { "name": "Putomaya with Mango", "description": "Served with ripe mango, when in season.", "price": 45, "category": "putomaya", "available": true },
-
-  { "name": "Banana Chips", "description": "Crunchy and lightly sweet, one pack.", "price": 35, "category": "chips", "available": true },
-  { "name": "Camote Chips", "description": "Thin, crunchy sweet potato, one pack.", "price": 35, "category": "chips", "available": true }
+  { "name": "Putomaya", "description": "Soft, sticky rice. Perfect for breakfast or merienda.", "price": 0, "category": "merienda", "available": true },
+  { "name": "Chips", "description": "Crunchy and good for sharing.", "price": 0, "category": "merienda", "available": true }
 ]

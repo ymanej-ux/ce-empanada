@@ -1,0 +1,40 @@
+/* Extra design only for CE Empanada. style.css stays the same as the template. */
+
+/* Phone: text on solid brown, then the bright empanada picture below the buttons */
+.hero.has-image {
+  padding-bottom: 19rem;
+  background:
+    linear-gradient(to bottom, var(--color-primary-dark) calc(100% - 19rem), transparent calc(100% - 13rem)),
+    var(--hero-image) right bottom / auto 19rem no-repeat,
+    var(--color-primary-dark);
+}
+
+.hero h1 { font-size: 3rem; }
+h2 { font-size: 2.1rem; }
+h3 { font-size: 1.45rem; }
+.brand { font-size: 1.45rem; }
+.dish-name { font-weight: 800; font-size: 1.15rem; }
+
+/* Tablet and desktop: text on the left, bright picture on the right */
+@media (min-width: 640px) {
+  .hero.has-image {
+    padding: 5rem 0;
+    background:
+      linear-gradient(to right, var(--color-primary-dark) 48%, transparent 72%),
+      var(--hero-image) right center / auto 100% no-repeat,
+      var(--color-primary-dark);
+  }
+  .hero.has-image .hero-text { max-width: 46%; }
+  .hero.has-image .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero h1 { font-size: min(4rem, 7.5vw); } /* stays on the dark side on small tablets */
+}
+
+/* Very wide screens: the picture grows too, so its left edge never shows */
+@media (min-width: 1600px) {
+  .hero.has-image { background-size: auto, max(56vw, 68rem) auto, auto; }
+}
+
+/* Bigger food pictures on desktop: 2 in a row, not 4 */
+@media (min-width: 960px) {
+  .gallery { grid-template-columns: 1fr 1fr; }
+}

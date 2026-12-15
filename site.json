@@ -2,13 +2,14 @@
   "business": {
     "name": "CE Empanada",
     "shortName": "CE Empanada",
-    "kicker": "Baclayon, Bohol · Made to order",
-    "heroText": "Golden-brown empanada, putomaya and chips, lami kaayo! Order online ahead of time, or find us at the mercado every tabo.",
-    "heroButton": "See the menu",
-    "pageTitle": "CE Empanada | Pre-order empanada in Baclayon, Bohol",
-    "metaDescription": "CE Empanada in Baclayon, Bohol. Pre-order golden-brown empanada, putomaya and chips online, or find us at the mercado every tabo (market day).",
+    "kicker": "Baclayon, Bohol · Freshly made",
+    "heroText": "Crispy, golden brown and made with love. Lami kaayo! Pre-order online, or find us at the mercado every tabo.",
+    "heroButton": "See what's cooking",
+    "pageTitle": "CE Empanada | Crispy, fresh empanada in Baclayon, Bohol",
+    "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Putomaya and chips too! Message us to pre-order, or find us at the mercado every tabo.",
     "location": "Baclayon, Bohol",
-    "language": "en"
+    "language": "en",
+    "heroImage": { "src": "images/hero.svg", "position": "78% 60%" }
   },
 
   "contact": {
@@ -19,23 +20,19 @@
   },
 
   "address": {
-    "navLabel": "Find us",
-    "title": "Order & Find Us",
-    "lines": ["123 Placeholder Street", "Baclayon, Bohol 6301"],
-    "mapsQuery": "123 Placeholder Street, Baclayon, Bohol",
-    "isPlaceholder": true,
-    "note": "Naa pud mi sa mercado sa Baclayon kada tabo. Message us first to ask where to find us!"
+    "navLabel": "Order",
+    "title": "Gutom na? Order now!",
+    "lines": ["Baclayon, Bohol"],
+    "mapsQuery": "",
+    "isPlaceholder": false,
+    "note": "Message or call us to pre-order. Naa pud mi sa mercado kada tabo, kita-kits ta!"
   },
 
   "hours": {
     "navLabel": "Hours",
     "title": "Order Hours",
-    "rows": [
-      { "days": "Online orders, Monday – Saturday", "time": "8:00 AM – 6:00 PM" },
-      { "days": "Online orders, Sunday", "time": "Closed" },
-      { "days": "Mercado (market day)", "time": "Every tabo" }
-    ],
-    "note": "Please message or call before you visit, so we can confirm your order and pick-up time."
+    "rows": [],
+    "note": ""
   },
 
   "social": {
@@ -47,38 +44,44 @@
   "colors": {
     "primary": "#94510f",
     "primaryDark": "#6b3607",
-    "accent": "#eba63a",
+    "accent": "#f2ab35",
     "background": "#fffaf0",
-    "backgroundAlt": "#fcefd8",
+    "backgroundAlt": "#fdecc8",
     "text": "#38230f",
     "textSoft": "#674a2f"
   },
 
   "fonts": {
-    "body": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-    "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
-    "googleFontsUrl": ""
+    "body": "\"Nunito\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "heading": "\"Lobster Two\", Georgia, serif",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Lobster+Two:wght@700&family=Nunito:wght@400;600;700;800&display=swap"
   },
+
+  "style": { "radius": "20px", "animations": true },
 
   "menu": {
     "navLabel": "Menu",
-    "title": "Our Menu",
-    "intro": "Sample items and prices for now. Message us for today's menu.",
+    "title": "Lami nga mga paborito",
+    "intro": "Made to order. Message us for today's prices and availability.",
     "groups": [
-      { "title": "Empanada", "category": "empanada", "column": 1 },
-      { "title": "Putomaya", "category": "putomaya", "column": 2 },
-      { "title": "Chips", "category": "chips", "column": 2 }
+      { "title": "Our specialty", "category": "empanada", "column": 1 },
+      { "title": "Pang-merienda", "category": "merienda", "column": 2 }
     ],
     "highlightTitle": "Pre-order:",
-    "highlight": "message or call us ahead of time to reserve yours.",
+    "highlight": "message us ahead of time to reserve yours!",
     "currency": "₱",
-    "freeLabel": "Libre!",
+    "freeLabel": "Ask price",
     "soldOutLabel": "Ubos na"
   },
 
   "gallery": {
-    "title": "Lami kaayo! A look at our food",
-    "images": []
+    "title": "Init pa, crispy pa!",
+    "images": [
+      { "src": "images/empanada.svg", "alt": "Drawing of three golden-brown empanadas on a plate" },
+      { "src": "images/putomaya.svg", "alt": "Drawing of putomaya sticky rice on a banana leaf" },
+      { "src": "images/chips.svg", "alt": "Drawing of a bowl full of crunchy chips" },
+      { "src": "images/mercado.svg", "alt": "Drawing of a CE Empanada stall at the mercado" }
+    ]
   },
 
   "footer": {
