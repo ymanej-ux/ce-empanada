@@ -1,10 +1,10 @@
 [
-  { "name": "Vegetable", "price": 18, "category": "empanada", "available": true },
   { "name": "Vegetable with Cheese", "price": 18, "category": "empanada", "available": true },
-  { "name": "Egg with Cheese", "price": 18, "category": "empanada", "available": true },
+  { "name": "Vegetable, Egg & Cheese", "price": 18, "category": "empanada", "available": true },
   { "name": "Ham & Cheese", "price": 18, "category": "empanada", "available": true },
-  { "name": "Special Pork & Chicken", "price": 25, "category": "empanada", "available": true },
+  { "name": "Pork Special", "description": "With vegetable, cheese and egg.", "price": 25, "category": "empanada", "available": true },
+  { "name": "Chicken Special", "description": "With vegetable, cheese and egg.", "price": 25, "category": "empanada", "available": true },
 
   { "name": "Puto Maya", "description": "Soft, sticky rice. Perfect for breakfast or merienda.", "price": 15, "category": "merienda", "available": true },
-  { "name": "Chips", "description": "Crunchy and good for sharing.", "price": 50, "category": "merienda", "available": true }
+  { "name": "Cassava Chips", "description": "Crunchy and good for sharing.", "price": 50, "category": "merienda", "available": true }
 ]

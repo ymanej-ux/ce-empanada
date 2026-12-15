@@ -9,7 +9,7 @@
     "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order, or find us at the mercado every tabo.",
     "location": "Baclayon, Bohol",
     "language": "en",
-    "heroImage": { "src": "images/hero.svg", "position": "78% 60%" }
+    "heroImage": { "src": "images/hero.jpg", "position": "78% 60%" }
   },
 
   "contact": {
@@ -77,10 +77,12 @@
   "gallery": {
     "title": "Init pa, crispy pa!",
     "images": [
-      { "src": "images/empanada.svg", "alt": "Drawing of three golden-brown empanadas on a plate" },
-      { "src": "images/putomaya.svg", "alt": "Drawing of puto maya sticky rice on a banana leaf" },
-      { "src": "images/chips.svg", "alt": "Drawing of a bowl full of crunchy chips" },
-      { "src": "images/mercado.svg", "alt": "Drawing of a CE Empanada stall at the mercado" }
+      { "src": "images/empanada.jpg", "alt": "Five golden-brown CE Empanada pieces in a clear pack with a thank you sticker" },
+      { "src": "images/boxes.jpg", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
+      { "src": "images/party-box.jpg", "alt": "Big white box of pork and chicken empanada tied with a red ribbon" },
+      { "src": "images/gift-box.jpg", "alt": "Polka dot gift box of empanada tied with a red ribbon" },
+      { "src": "images/mercado.jpg", "alt": "CE Empanada stall at the mercado with different empanada flavors and puto maya" },
+      { "src": "images/chips.jpg", "alt": "Pack of cassava chips" }
     ]
   },
 

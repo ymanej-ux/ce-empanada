@@ -15,10 +15,12 @@ h3 { font-size: 1.45rem; }
 .brand { font-size: 1.45rem; }
 .dish-name { font-weight: 800; font-size: 1.15rem; }
 
+.hero-logo { width: 7.5rem; margin-bottom: 1rem; }
+
 /* Tablet and desktop: text on the left, bright picture on the right */
 @media (min-width: 640px) {
   .hero.has-image {
-    padding: 5rem 0;
+    padding: 3rem 0;
     background:
       linear-gradient(to right, var(--color-primary-dark) 48%, transparent 72%),
       var(--hero-image) right center / auto 100% no-repeat,
