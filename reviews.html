@@ -18,7 +18,7 @@
   <link rel="icon" href="images/logo.png" type="image/png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@700&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="custom.css">
+  <link rel="stylesheet" href="custom.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -34,6 +34,15 @@
       </nav>
     </div>
   </header>
+
+  <!-- Language buttons (lang.js). The words are in translations.js -->
+  <div class="lang-bar">
+    <div class="container" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="fil" lang="fil" aria-pressed="false">Tagalog</button>
+      <button type="button" data-lang="ceb" lang="ceb" aria-pressed="false">Cebuano</button>
+    </div>
+  </div>
 
   <main id="main">
     <section class="section">
@@ -63,10 +72,12 @@
   <footer class="site-footer">
     <div class="container">
       <p>© 2026 CE Empanada · Baclayon, Bohol</p>
-      <p>Daghang salamat sa inyong order!</p>
+      <p>Thank you for your order!</p>
     </div>
   </footer>
 
+  <script src="translations.js?v=1" defer></script>
+  <script src="lang.js?v=1" defer></script>
   <script src="reviews.js" defer></script>
 </body>
 </html>

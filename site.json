@@ -3,7 +3,7 @@
     "name": "CE Empanada",
     "shortName": "CE Empanada",
     "kicker": "Baclayon, Bohol · Freshly made",
-    "heroText": "Crispy, golden brown and made with love. Lami kaayo! Message us to pre-order yours today.",
+    "heroText": "Crispy, golden brown and made with love. Message us to pre-order yours today.",
     "heroButton": "See what's cooking",
     "pageTitle": "CE Empanada | Crispy, fresh empanada in Baclayon, Bohol",
     "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order yours today!",
@@ -21,11 +21,11 @@
 
   "address": {
     "navLabel": "Order",
-    "title": "Gutom na? Order now!",
+    "title": "Hungry? Order now!",
     "lines": ["Baclayon, Bohol"],
     "mapsQuery": "",
     "isPlaceholder": false,
-    "note": "Message or call us to pre-order. Daghang salamat!"
+    "note": "Message or call us to pre-order. Thank you!"
   },
 
   "hours": {
@@ -61,17 +61,17 @@
 
   "menu": {
     "navLabel": "Menu",
-    "title": "Lami nga mga paborito",
+    "title": "Our delicious favorites",
     "intro": "Freshly made empanada in 5 flavors, from ₱18!",
     "groups": [
       { "title": "Empanada", "category": "empanada", "column": 1 },
-      { "title": "Pang-merienda", "category": "merienda", "column": 2 }
+      { "title": "Snacks", "category": "merienda", "column": 2 }
     ],
     "highlightTitle": "Customize your empanada box!",
     "highlight": "Mix your favorite flavors. Message us to pre-order.",
     "currency": "₱",
     "freeLabel": "Ask price",
-    "soldOutLabel": "Ubos na"
+    "soldOutLabel": "Sold out"
   },
 
   "gallery": {
@@ -94,6 +94,6 @@
   },
 
   "footer": {
-    "note": "Daghang salamat sa inyong order!"
+    "note": "Thank you for your order!"
   }
 }

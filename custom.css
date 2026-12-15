@@ -134,3 +134,24 @@ h3 { font-size: 1.45rem; }
   }
   .review-list[data-limit] .review { scroll-snap-align: start; }
 }
+
+/* Language buttons under the header */
+.lang-bar { background: var(--color-primary-dark); }
+.lang-bar .container { display: flex; justify-content: center; gap: 0.25rem; padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.lang-bar button {
+  min-height: 48px;
+  padding: 0 0.9rem;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* The chosen language: yellow and underlined, so it does not depend on color only */
+.lang-bar button[aria-pressed="true"] { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.lang-bar button:focus-visible { outline: 3px solid #fff; outline-offset: -4px; border-radius: 8px; }
+
+@media (min-width: 640px) {
+  .lang-bar .container { justify-content: flex-end; }
+}
