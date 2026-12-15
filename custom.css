@@ -70,3 +70,67 @@ h3 { font-size: 1.45rem; }
 
 /* Free delivery box above the order buttons */
 .delivery { margin: 1rem 0 1.5rem; }
+
+/* ===== Testimonials (index.html and reviews.html) ===== */
+/* reviews.html does not use site.js, so it needs the colors and fonts from site.json here */
+:root {
+  --color-primary: #94510f;
+  --color-primary-dark: #6b3607;
+  --color-accent: #f2ab35;
+  --color-bg: #fffaf0;
+  --color-bg-alt: #fdecc8;
+  --color-text: #38230f;
+  --color-text-soft: #674a2f;
+  --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Lobster Two", Georgia, serif;
+  --radius: 20px;
+}
+
+.reviews-title { font-size: 2.5rem; color: var(--color-primary-dark); }
+
+.review-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.review {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.review img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.review figure { margin: 0; padding: 1.25rem; }
+.review blockquote { margin: 0; }
+.review-text { margin: 0 0 1rem; white-space: pre-line; }
+.review-text::before { content: "\201C"; }
+.review-text::after { content: "\201D"; }
+.review-name { display: block; font-weight: 800; color: var(--color-primary); }
+.review-order { display: block; font-size: 0.9rem; color: var(--color-text-soft); }
+.review-more { margin: 1.5rem 0 0; text-align: center; }
+
+@media (min-width: 640px) {
+  .review-list { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+}
+
+/* Main page on phones: one row to swipe, so it is only a short glimpse */
+@media (max-width: 639px) {
+  .review-list[data-limit] {
+    grid-auto-flow: column;
+    grid-auto-columns: 85%;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .review-list[data-limit] .review { scroll-snap-align: start; }
+}

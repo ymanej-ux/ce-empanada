@@ -85,6 +85,16 @@
       </div>
     </section>
 
+    <!-- TESTIMONIALS: the first 3 from reviews.json. Hidden while reviews.json is empty. -->
+    <section id="reviews" class="section" hidden>
+      <div class="container">
+        <h2>What our customers say</h2>
+        <p class="section-intro">From our bulk order customers.</p>
+        <ul class="review-list" id="review-list" data-limit="3" tabindex="0" aria-label="Customer reviews"></ul>
+        <p class="review-more"><a class="btn btn-primary" href="reviews.html">See all reviews</a></p>
+      </div>
+    </section>
+
     <!-- HOURS -->
     <section id="hours" class="section">
       <div class="container">
@@ -123,5 +133,6 @@
   </footer>
 
   <script src="site.js" defer></script>
+  <script src="reviews.js" defer></script>
 </body>
 </html>
