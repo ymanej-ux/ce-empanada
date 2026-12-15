@@ -3,10 +3,10 @@
     "name": "CE Empanada",
     "shortName": "CE Empanada",
     "kicker": "Baclayon, Bohol · Freshly made",
-    "heroText": "Crispy, golden brown and made with love. Lami kaayo! Pre-order online, or find us at the mercado every tabo.",
+    "heroText": "Crispy, golden brown and made with love. Lami kaayo! Message us to pre-order yours today.",
     "heroButton": "See what's cooking",
     "pageTitle": "CE Empanada | Crispy, fresh empanada in Baclayon, Bohol",
-    "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order, or find us at the mercado every tabo.",
+    "metaDescription": "Crispy, golden-brown empanada made with love in Baclayon, Bohol. Puto maya and chips too! Message us to pre-order yours today!",
     "location": "Baclayon, Bohol",
     "language": "en",
     "heroImage": { "src": "images/hero.jpg", "position": "78% 60%" }
@@ -25,7 +25,7 @@
     "lines": ["Baclayon, Bohol"],
     "mapsQuery": "",
     "isPlaceholder": false,
-    "note": "Message or call us to pre-order. Naa pud mi sa mercado kada tabo, kita-kits ta!"
+    "note": "Message or call us to pre-order. Daghang salamat!"
   },
 
   "hours": {
@@ -81,7 +81,7 @@
       { "src": "images/boxes.jpg", "alt": "CE Empanada gift boxes and a carry box filled with empanada" },
       { "src": "images/party-box.jpg", "alt": "Big white box of pork and chicken empanada tied with a red ribbon" },
       { "src": "images/gift-box.jpg", "alt": "Polka dot gift box of empanada tied with a red ribbon" },
-      { "src": "images/mercado.jpg", "alt": "CE Empanada stall at the mercado with different empanada flavors and puto maya" },
+      { "src": "images/packs.jpg", "alt": "Freshly made empanada packed and ready to go" },
       { "src": "images/chips.jpg", "alt": "Pack of cassava chips" }
     ]
   },
