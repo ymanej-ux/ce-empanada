@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- List of pages for Google. Add reviews.html here when it has real reviews. -->
+<!-- List of pages for Google. Change lastmod when a page changes. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ce-empanada.pages.dev/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ce-empanada.pages.dev/reviews</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
