@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "name": "Ma'am Tess",
+    "text": "Thank you mga officers sa military akong tagaan ani sa sunod orders.",
+    "photo": "images/review-tess.jpg",
+    "alt": "Messenger chat with Ma'am Tess. CE Empanada replied: Salamat pud sa pag-order ug pagsalig, Ma'am Tess. Happy trip!"
+  },
+  {
+    "name": "Fresh delivery",
+    "order": "16 Dec 2026",
+    "photo": "images/delivery-school.webp",
+    "alt": "Customer in a red blouse holding a white box of empanada tied with a red ribbon"
+  },
+  {
+    "name": "Fresh delivery",
+    "order": "16 Dec 2026",
+    "photo": "images/delivery-home.webp",
+    "alt": "Smiling customer at the door holding a box of empanada with a red ribbon"
+  },
+  {
+    "name": "Fresh delivery",
+    "order": "16 Dec 2026 · Chicken Flavor, Pork Special",
+    "photo": "images/delivery-box.webp",
+    "alt": "White box of empanada with a clear window and a red ribbon, marked Chicken Flavor and Pork Special"
+  },
+  {
+    "name": "Fresh delivery",
+    "order": "16 Dec 2026",
+    "photo": "images/delivery-packs.webp",
+    "alt": "Four small cream boxes with handles, filled with empanada"
+  }
+]

@@ -109,6 +109,9 @@ h3 { font-size: 1.45rem; }
   object-fit: cover;
 }
 
+/* Delivery photo without a quote: phone photos are tall, so do not cut them short */
+.review-delivery img { aspect-ratio: 3 / 4; }
+
 .review figure { margin: 0; padding: 1.25rem; }
 .review blockquote { margin: 0; }
 .review-text { margin: 0 0 1rem; white-space: pre-line; }

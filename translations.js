@@ -111,6 +111,7 @@ const TRANSLATIONS = {
   "What our customers say": ["Sabi ng aming mga customer", "Sulti sa among mga customer"],
   "From our bulk order customers.": ["Mula sa mga umorder nang maramihan.", "Gikan sa mga ni-order og daghan."],
   "Customer reviews": ["Mga review ng customer", "Mga review sa customer"],
+  "Fresh delivery": ["Bagong deliver", "Bag-ong deliver"],
   "See all reviews": ["Tingnan lahat ng review", "Tan-awa ang tanan nga review"],
   "Bulk orders for parties, offices and celebrations.": [
     "Maramihang order para sa party, opisina at handaan.",

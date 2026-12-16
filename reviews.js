@@ -8,6 +8,7 @@
 // { "name": "Maria S.", "order": "50 pieces, birthday", "text": "Lami kaayo!",
 //   "photo": "images/review-maria.jpg", "alt": "Box of empanada on a party table" }
 // "photo" and "alt" are optional. Put the newest one first.
+// Delivery photo without a review: leave out "text". Use a tall photo (3:4, 720x960).
 // =====================================================================
 
 function reviewText(tag, className, text) {
@@ -33,12 +34,17 @@ function createReview(review) {
   }
 
   const figure = document.createElement("figure");
-  const quote = document.createElement("blockquote");
-  quote.append(reviewText("p", "review-text", review.text));
+  if (review.text) {
+    const quote = document.createElement("blockquote");
+    quote.append(reviewText("p", "review-text", review.text));
+    figure.append(quote);
+  } else {
+    li.classList.add("review-delivery"); // no words from the customer: a tall photo card
+  }
   const caption = document.createElement("figcaption");
   caption.append(reviewText("span", "review-name", review.name));
   if (review.order) caption.append(reviewText("span", "review-order", review.order));
-  figure.append(quote, caption);
+  figure.append(caption);
   li.append(figure);
   return li;
 }
